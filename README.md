@@ -1,10 +1,10 @@
 # 🎨 Awesome Copy-Paste UI
 
 [![Total Libraries](https://img.shields.io/badge/Total_Libraries-10-blue)]()
-[![Active Links](https://img.shields.io/badge/Active_Links-10-green)]()
+[![Active Links](https://img.shields.io/badge/Active_Links-9-green)]()
 [![Auto Update](https://img.shields.io/badge/Auto_Update-Daily-purple)]()
 
-> 🕒 **Last auto update:** Monday, December 14, 2026 at 6:50:17 AM
+> 🕒 **Last auto update:** Tuesday, December 15, 2026 at 1:04:35 PM
 
 ✨ A treasure trove of ultra-smooth UI Components following the 'Copy & Paste' standard. No heavy npm install needed - if it looks good, copy and paste it directly into your project! Helps Vibe Coders build Landing Pages and Web Apps in no time.
 
@@ -42,7 +42,7 @@
 
 | Library Name | Short Description | Core Technology (Styling) | Web Status |
 |---|---|---|---|
-| [Park UI](https://park-ui.com/) | Cross-platform UI components with minimalist design, supports Vue and Solid. | Tailwind CSS + Ark UI | 🟢 |
+| [Park UI](https://park-ui.com/) | Cross-platform UI components with minimalist design, supports Vue and Solid. | Tailwind CSS + Ark UI | 🔴 |
 
 ## 📦 Animations & Assets
 
