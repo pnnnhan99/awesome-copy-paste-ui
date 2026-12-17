@@ -1,10 +1,10 @@
 # 🎨 Awesome Copy-Paste UI
 
 [![Total Libraries](https://img.shields.io/badge/Total_Libraries-10-blue)]()
-[![Active Links](https://img.shields.io/badge/Active_Links-9-green)]()
+[![Active Links](https://img.shields.io/badge/Active_Links-8-green)]()
 [![Auto Update](https://img.shields.io/badge/Auto_Update-Daily-purple)]()
 
-> 🕒 **Last auto update:** Wednesday, December 16, 2026 at 11:16:39 PM
+> 🕒 **Last auto update:** Thursday, December 17, 2026 at 8:51:18 PM
 
 ✨ A treasure trove of ultra-smooth UI Components following the 'Copy & Paste' standard. No heavy npm install needed - if it looks good, copy and paste it directly into your project! Helps Vibe Coders build Landing Pages and Web Apps in no time.
 
@@ -36,7 +36,7 @@
 
 | Library Name | Short Description | Core Technology (Styling) | Web Status |
 |---|---|---|---|
-| [Flowbite](https://flowbite.com/) | Massive open-source UI Component system based on Tailwind. | Tailwind CSS | 🟢 |
+| [Flowbite](https://flowbite.com/) | Massive open-source UI Component system based on Tailwind. | Tailwind CSS | 🔴 |
 
 ## 📦 React / Vue / Solid
 
